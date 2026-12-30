@@ -6,7 +6,7 @@ I work in IT infrastructure at the City of Las Vegas, New Mexico, supporting Win
 
 My projects connect those interests through tools that help an investigator review identity events, inspect cloud configurations or check a restored directory. I value readable code, traceable findings, reproducible examples and clear limits on what a result establishes.
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-ibrar-04mh04/) · [Google Scholar](https://scholar.google.com/citations?user=0T4rB38AAAAJ) · [ORCID](https://orcid.org/0009-0001-4236-0069)
+[Google Scholar](https://scholar.google.com/citations?user=0T4rB38AAAAJ) · [ORCID](https://orcid.org/0009-0001-4236-0069)
 
 ## Selected projects
 
