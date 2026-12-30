@@ -12,6 +12,7 @@ My projects connect those interests through tools that help an investigator revi
 
 | Project | Problem it addresses | Start here |
 | --- | --- | --- |
+| [CloudMigrate Guard](https://github.com/RanaAbrar521/cloudmigrate-guard) | Reviews CloudTrail activity with explainable rules, migration context and behavioral anomalies | [Sample report](https://github.com/RanaAbrar521/cloudmigrate-guard/blob/main/docs/sample-report.md) |
 | [Identity Log Triage](https://github.com/RanaAbrar521/identity-log-triage) | Connects login failures and later successes into explainable investigation findings | [Sample report](https://github.com/RanaAbrar521/identity-log-triage/blob/main/docs/sample-report.md) |
 | [Cloud Posture Audit](https://github.com/RanaAbrar521/cloud-posture-audit) | Reviews saved AWS configuration data for security concerns | [Project documentation](https://github.com/RanaAbrar521/cloud-posture-audit#readme) |
 | [Restore Readiness Check](https://github.com/RanaAbrar521/restore-readiness-check) | Checks restored file names and contents against a trusted manifest | [Example report](https://github.com/RanaAbrar521/restore-readiness-check/blob/main/examples/report.md) |
