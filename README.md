@@ -12,12 +12,14 @@ My projects connect those interests through tools that help an investigator revi
 
 | Project | Problem it addresses | Start here |
 | --- | --- | --- |
-| [CloudMigrate Guard](https://github.com/RanaAbrar521/cloudmigrate-guard) | Reviews CloudTrail activity with explainable rules, migration context and behavioral anomalies | [Sample report](https://github.com/RanaAbrar521/cloudmigrate-guard/blob/main/docs/sample-report.md) |
+| [CloudMigrate Guard](https://github.com/RanaAbrar521/cloudmigrate-guard) | Reviews CloudTrail activity and exports browser-ready investigation reports with linked evidence | [HTML report guide](https://github.com/RanaAbrar521/cloudmigrate-guard/blob/main/docs/html-reports.md) |
 | [Identity Log Triage](https://github.com/RanaAbrar521/identity-log-triage) | Connects login failures and later successes into explainable investigation findings | [Sample report](https://github.com/RanaAbrar521/identity-log-triage/blob/main/docs/sample-report.md) |
 | [Cloud Posture Audit](https://github.com/RanaAbrar521/cloud-posture-audit) | Reviews saved AWS configuration data for security concerns | [Project documentation](https://github.com/RanaAbrar521/cloud-posture-audit#readme) |
 | [Restore Readiness Check](https://github.com/RanaAbrar521/restore-readiness-check) | Checks restored file names and contents against a trusted manifest | [Example report](https://github.com/RanaAbrar521/restore-readiness-check/blob/main/examples/report.md) |
 | [CipherTell](https://github.com/RanaAbrar521/ciphertell) | Explores file integrity signals, ransomware indicators and recovery verification | [Design and scope](https://github.com/RanaAbrar521/ciphertell#readme) |
 | [Cloud Migration Threat Detection](https://github.com/RanaAbrar521/Cloud-Migration-Threat-Detection) | Evaluates intrusion detection on public benchmark records, including previously unseen attack types | [Evaluation protocol](https://github.com/RanaAbrar521/Cloud-Migration-Threat-Detection/blob/main/docs/protocol.md) |
+
+CloudMigrate Guard 1.2 adds offline HTML investigation reports with identity priorities, finding explanations and linked evidence. Try the [synthetic sample](https://github.com/RanaAbrar521/cloudmigrate-guard/blob/main/docs/sample-report.html) or follow the [export guide](https://github.com/RanaAbrar521/cloudmigrate-guard/blob/main/docs/html-reports.md).
 
 ## Technical focus
 
