@@ -1,0 +1,46 @@
+name: Endpoint support tests
+on:
+  push:
+    paths:
+      - 'projects/endpoint-support-toolkit/**'
+      - '.github/workflows/endpoint-support-tests.yml'
+  pull_request:
+    paths:
+      - 'projects/endpoint-support-toolkit/**'
+      - '.github/workflows/endpoint-support-tests.yml'
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: projects/endpoint-support-toolkit
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python triage.py examples/incident.json
+  powershell-syntax:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          $tokens = $null; $errors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile("$PWD/Collect-Endpoint.ps1", [ref]$tokens, [ref]$errors) | Out-Null
+          if ($errors.Count) { $errors | Write-Output; exit 1 }
+  windows-integration:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: powershell
+        run: .\tests\Windows-Smoke.ps1

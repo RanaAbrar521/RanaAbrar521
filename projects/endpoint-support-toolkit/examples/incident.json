@@ -1,0 +1,9 @@
+{
+  "disk_free_pct": 3.2,
+  "memory_used_pct": 94,
+  "dns_ok": false,
+  "tcp_ok": false,
+  "spooler_running": false,
+  "vpn_required": true,
+  "vpn_connected": null
+}
