@@ -12,6 +12,7 @@ My projects connect those interests through tools that help an investigator revi
 
 | Project | Problem it addresses | Start here |
 | --- | --- | --- |
+| [Endpoint Support Toolkit](projects/endpoint-support-toolkit) | Read-only Windows endpoint diagnostics, network troubleshooting and ticket escalation | [Quick demo](projects/endpoint-support-toolkit#quick-demo-python-311-no-dependencies) |
 | [CloudMigrate Guard](https://github.com/RanaAbrar521/cloudmigrate-guard) | Reviews CloudTrail activity and exports browser-ready investigation reports with linked evidence | [HTML report guide](https://github.com/RanaAbrar521/cloudmigrate-guard/blob/main/docs/html-reports.md) |
 | [Identity Log Triage](https://github.com/RanaAbrar521/identity-log-triage) | Connects login failures and later successes into explainable investigation findings | [Sample report](https://github.com/RanaAbrar521/identity-log-triage/blob/main/docs/sample-report.md) |
 | [Cloud Posture Audit](https://github.com/RanaAbrar521/cloud-posture-audit) | Reviews saved AWS configuration data for security concerns | [Project documentation](https://github.com/RanaAbrar521/cloud-posture-audit#readme) |
